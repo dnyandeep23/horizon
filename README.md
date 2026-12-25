@@ -108,23 +108,26 @@ The parser checks voucher rounding, invoice allocations, receivables, sales and 
 
 ```text
 Horizon/
-├── README.md                  # Project overview and setup
-├── ANALYSIS.md                # Accounting analysis and credit evidence
-├── THINKING.md                # Credit note, AI architecture and design choices
-├── docs/images/               # Device mockups and actual UI screenshots
-├── data/                      # Challenge brief, job description and Tally XML
-├── prototype/
-│   ├── app/
-│   │   ├── dashboard.jsx      # Interactive owner and lender views
-│   │   ├── accounts.json      # Generated accounting snapshot
-│   │   ├── globals.css        # Responsive styling
-│   │   ├── layout.js          # Root layout and metadata
-│   │   └── page.js            # App entry point
-│   ├── snapshot.py            # Tally parsing and validation
-│   ├── next.config.mjs        # Static export configuration
-│   └── .env.example           # Configuration notes
-└── submission/
-    └── EMAIL.md               # Submission email draft
+├── README.md                  # Project overview and setup instructions
+├── ANALYSIS.md                # Financial analysis and insights
+├── THINKING.md                # Architecture, approach and design decisions
+├── docs/
+│   └── images/                # Application screenshots and mockups
+├── data/                      # Source datasets and reference documents
+└── prototype/
+    ├── app/
+    │   ├── dashboard.jsx      # Interactive dashboards
+    │   ├── accounts.json      # Processed financial data
+    │   ├── globals.css        # Global styles and responsive layouts
+    │   ├── layout.js          # Application layout and metadata
+    │   └── page.js            # Application entry point
+    ├── snapshot.py            # Data processing and validation
+    ├── package.json           # Dependencies and scripts
+    ├── package-lock.json      # Dependency version management
+    ├── next.config.mjs        # Next.js configuration
+    ├── .gitignore             # Git exclusion rules
+    └── .env.example           # Environment configuration template
+
 ```
 
 ## Prototype boundaries
