@@ -1,0 +1,342 @@
+{
+  "company": "Shree Ganesh Polymers",
+  "monthly": {
+    "Dec": 525950250,
+    "Jan": 538004900,
+    "Feb": 562886350,
+    "Mar": 609911600,
+    "Apr": 557720600,
+    "May": 532764000,
+    "Jun": 467665250,
+    "Jul": 475120000,
+    "Aug": 541447700,
+    "Sep": 563609750,
+    "Oct": 615014050,
+    "Nov": 567711800
+  },
+  "sales": 6557806250,
+  "ebitda": 1267200650,
+  "buyers": [
+    {
+      "name": "Ashoka Auto Components Pvt Ltd",
+      "sales": 1442701550,
+      "open": [
+        {
+          "ref": "SGP/2610/0222",
+          "amount": 50503292,
+          "age": 44,
+          "day": "17 Oct"
+        },
+        {
+          "ref": "SGP/2610/0223",
+          "amount": 52425217,
+          "age": 40,
+          "day": "21 Oct"
+        },
+        {
+          "ref": "SGP/2611/0243",
+          "amount": 47409804,
+          "age": 23,
+          "day": "07 Nov"
+        },
+        {
+          "ref": "SGP/2611/0244",
+          "amount": 54310208,
+          "age": 13,
+          "day": "17 Nov"
+        },
+        {
+          "ref": "SGP/2611/0245",
+          "amount": 50867440,
+          "age": 7,
+          "day": "23 Nov"
+        }
+      ],
+      "last": "24 Nov",
+      "due": 255515961,
+      "days": 42.9
+    },
+    {
+      "name": "Deccan Engineering Works",
+      "sales": 984088400,
+      "open": [
+        {
+          "ref": "SGP/2610/0225",
+          "amount": 38650428,
+          "age": 49,
+          "day": "12 Oct"
+        },
+        {
+          "ref": "SGP/2610/0226",
+          "amount": 38348112,
+          "age": 38,
+          "day": "23 Oct"
+        },
+        {
+          "ref": "SGP/2611/0246",
+          "amount": 36430848,
+          "age": 21,
+          "day": "09 Nov"
+        },
+        {
+          "ref": "SGP/2611/0247",
+          "amount": 29893176,
+          "age": 18,
+          "day": "12 Nov"
+        },
+        {
+          "ref": "SGP/2611/0248",
+          "amount": 35224416,
+          "age": 7,
+          "day": "23 Nov"
+        }
+      ],
+      "last": "28 Nov",
+      "due": 178546980,
+      "days": 45.9
+    },
+    {
+      "name": "Meridian Packaging LLP",
+      "sales": 715966500,
+      "open": [
+        {
+          "ref": "SGP/2611/0249",
+          "amount": 22071900,
+          "age": 27,
+          "day": "03 Nov"
+        },
+        {
+          "ref": "SGP/2611/0250",
+          "amount": 22927400,
+          "age": 19,
+          "day": "11 Nov"
+        },
+        {
+          "ref": "SGP/2611/0251",
+          "amount": 22944510,
+          "age": 6,
+          "day": "24 Nov"
+        }
+      ],
+      "last": "24 Nov",
+      "due": 67943810,
+      "days": 35.8
+    },
+    {
+      "name": "Sunrise Agro Equipment",
+      "sales": 519919600,
+      "open": [
+        {
+          "ref": "SGP/2608/0186",
+          "amount": 26059592,
+          "age": 115,
+          "day": "07 Aug"
+        },
+        {
+          "ref": "SGP/2608/0187",
+          "amount": 26461972,
+          "age": 105,
+          "day": "17 Aug"
+        },
+        {
+          "ref": "SGP/2609/0208",
+          "amount": 24311068,
+          "age": 84,
+          "day": "07 Sep"
+        },
+        {
+          "ref": "SGP/2609/0209",
+          "amount": 25840112,
+          "age": 70,
+          "day": "21 Sep"
+        },
+        {
+          "ref": "SGP/2610/0230",
+          "amount": 28722616,
+          "age": 54,
+          "day": "07 Oct"
+        },
+        {
+          "ref": "SGP/2610/0231",
+          "amount": 26769244,
+          "age": 42,
+          "day": "19 Oct"
+        },
+        {
+          "ref": "SGP/2611/0252",
+          "amount": 24033060,
+          "age": 27,
+          "day": "03 Nov"
+        },
+        {
+          "ref": "SGP/2611/0253",
+          "amount": 28459240,
+          "age": 12,
+          "day": "18 Nov"
+        }
+      ],
+      "last": "01 Sep",
+      "due": 210656904,
+      "days": 49.8
+    },
+    {
+      "name": "Bharat Rail Fabrication",
+      "sales": 470443200,
+      "open": [
+        {
+          "ref": "SGP/2608/0188",
+          "amount": 20953968,
+          "age": 119,
+          "day": "03 Aug"
+        },
+        {
+          "ref": "SGP/2610/0233",
+          "amount": 26510352,
+          "age": 44,
+          "day": "17 Oct"
+        },
+        {
+          "ref": "SGP/2611/0254",
+          "amount": 25609776,
+          "age": 25,
+          "day": "05 Nov"
+        },
+        {
+          "ref": "SGP/2611/0255",
+          "amount": 24983904,
+          "age": 14,
+          "day": "16 Nov"
+        }
+      ],
+      "last": "20 Nov",
+      "due": 98058000,
+      "days": 47.2
+    },
+    {
+      "name": "Kaveri Pumps Pvt Ltd",
+      "sales": 453133200,
+      "open": [
+        {
+          "ref": "SGP/2610/0235",
+          "amount": 27083832,
+          "age": 42,
+          "day": "19 Oct"
+        },
+        {
+          "ref": "SGP/2611/0256",
+          "amount": 26096172,
+          "age": 23,
+          "day": "07 Nov"
+        },
+        {
+          "ref": "SGP/2611/0257",
+          "amount": 22021160,
+          "age": 14,
+          "day": "16 Nov"
+        }
+      ],
+      "last": "19 Nov",
+      "due": 75201164,
+      "days": 41.7
+    },
+    {
+      "name": "Nordwind Appliances India",
+      "sales": 392304000,
+      "open": [
+        {
+          "ref": "SGP/2611/0258",
+          "amount": 19373712,
+          "age": 21,
+          "day": "09 Nov"
+        },
+        {
+          "ref": "SGP/2611/0259",
+          "amount": 18937584,
+          "age": 14,
+          "day": "16 Nov"
+        }
+      ],
+      "last": "29 Nov",
+      "due": 38311296,
+      "days": 35.0
+    },
+    {
+      "name": "Vimal Electricals",
+      "sales": 335176800,
+      "open": [
+        {
+          "ref": "SGP/2611/0260",
+          "amount": 33992496,
+          "age": 21,
+          "day": "09 Nov"
+        }
+      ],
+      "last": "23 Nov",
+      "due": 33992496,
+      "days": 48.5
+    },
+    {
+      "name": "Prakash Home Products",
+      "sales": 331064000,
+      "open": [
+        {
+          "ref": "SGP/2611/0261",
+          "amount": 31208640,
+          "age": 21,
+          "day": "09 Nov"
+        }
+      ],
+      "last": "14 Nov",
+      "due": 31208640,
+      "days": 36.0
+    },
+    {
+      "name": "Indus Medical Devices",
+      "sales": 329416200,
+      "open": [
+        {
+          "ref": "SGP/2611/0262",
+          "amount": 32072400,
+          "age": 27,
+          "day": "03 Nov"
+        }
+      ],
+      "last": "31 Oct",
+      "due": 32072400,
+      "days": 28.2
+    },
+    {
+      "name": "Orbit Toys Pvt Ltd",
+      "sales": 326043800,
+      "open": [
+        {
+          "ref": "SGP/2611/0263",
+          "amount": 36239688,
+          "age": 27,
+          "day": "03 Nov"
+        }
+      ],
+      "last": "17 Nov",
+      "due": 36239688,
+      "days": 46.3
+    },
+    {
+      "name": "Sai Krupa Traders",
+      "sales": 257549000,
+      "open": [],
+      "last": "24 Nov",
+      "due": 0,
+      "days": 25.3
+    }
+  ],
+  "due": 1057747339,
+  "bank": 669069435,
+  "low": -140343316,
+  "lowDate": "20 Jan",
+  "debt": 148000000,
+  "service": 157242600,
+  "suppliers": 351202928,
+  "output": 1180405134,
+  "credit": 620322876,
+  "gstPaid": 511467450
+}
